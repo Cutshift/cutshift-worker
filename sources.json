@@ -1,10 +1,10 @@
 {
-  "version": "0.5.0-beta.7",
+  "version": "0.5.0-beta.8",
   "channel": "beta",
   "releasesUrl": "https://github.com/Cutshift/cutshift-worker/releases/download",
   "targets": {
     "linux-x64": {
-      "sha256": "23ba45988d5d7e6b87c9adad4184d93b3b07b684efca987e3b441e0e21f4d308",
+      "sha256": "9df80e28017c5df5a4ea31908176fa511fd9f5e4bc34de155b99ff567496190d",
       "compositor": {
         "url": "https://registry.npmjs.org/@remotion/compositor-linux-x64-gnu/-/compositor-linux-x64-gnu-4.0.539.tgz",
         "integrity": "sha512-HecJAZPrje7UVO37E6qq/lb7GXn+bm5UQUVDji02BwIe1eMQq75fpkcOQkrZ4VdV8KnGFKAGQq3CbFiplmn/ZA==",
@@ -12,7 +12,7 @@
       }
     },
     "linux-arm64": {
-      "sha256": "8163d6baf660208282afd951c94138483a554708b7e0af5e7ab9fdb1aeae9dd0",
+      "sha256": "d5c17f1e257d29c6484ed863378c46647ad4c3f219917d20834f92f9f531ddff",
       "compositor": {
         "url": "https://registry.npmjs.org/@remotion/compositor-linux-arm64-gnu/-/compositor-linux-arm64-gnu-4.0.539.tgz",
         "integrity": "sha512-P3gdsInE2eLomuOZMDiCImRb12wVYNzvzuvL0nqVZ2vskhO207lVU+9B5ceb6MyaNRo6jxOzY67iaTxf+BlO7A==",
@@ -20,7 +20,7 @@
       }
     },
     "darwin-arm64": {
-      "sha256": "c824366845a8a6b98df87b2daab72c8f32b2f5526885d5d936938f0fc59cdbb5",
+      "sha256": "e1d48e628e2030aad32a5448dfa4ae6fb8624b33af948c2c1eefd60428815fd4",
       "compositor": {
         "url": "https://registry.npmjs.org/@remotion/compositor-darwin-arm64/-/compositor-darwin-arm64-4.0.539.tgz",
         "integrity": "sha512-B5jSFaTWwa7KNeSHcRGNlBzJiOfPjpvDjkSuWrUx721GiBtqUhm2oIh2147cxsESQMHlGbbk6cxMKBqUrDxrvg==",
@@ -28,7 +28,7 @@
       }
     },
     "darwin-x64": {
-      "sha256": "421378c0709ae593081177cd27c92eb13c47d01adf6771bf74294e1139de060e",
+      "sha256": "5381f216147bc5ef7a4bbc15be8363b7af824c82dc607dbeecc0ef2121cb5e1f",
       "compositor": {
         "url": "https://registry.npmjs.org/@remotion/compositor-darwin-x64/-/compositor-darwin-x64-4.0.539.tgz",
         "integrity": "sha512-YneSxqpwmdXvGi6+I69o+721Cd0Ff5y5Qc6m98ahKnrX6AuR37hl+yC1oT/gQHE30POYRfSxCADTNGqY5AmP9Q==",
