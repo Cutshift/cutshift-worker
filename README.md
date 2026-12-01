@@ -1,6 +1,6 @@
 # cutshift worker
 
-> **The beta branch.** This branch's flake builds the beta worker 0.5.0-beta.8: the package `cutshift-worker-beta`, the command
+> **The beta branch.** This branch's flake builds the beta worker 0.5.0-beta.9: the package `cutshift-worker-beta`, the command
 > `cutshift-beta`, installed beside the stable worker (`nix profile install github:Cutshift/cutshift-worker/beta`).
 > The stable worker is on the main branch.
 
@@ -119,8 +119,8 @@ cutshift self uninstall
   their times, members and devices). Never your written text in plain, never your media. When your browser cannot
   reach the worker directly, the studio relays an end-to-end encrypted connection and sees ciphertext only.
   Optional sealed storage keeps an encrypted copy only you and your team can read.
-- **Downloads on first use** (pinned versions, checked against their checksums): FFmpeg (GitHub: BtbN/FFmpeg-Builds
-  for Linux; ffmpeg.martin-riedl.de for macOS), a headless Chromium (cdn.playwright.dev), uv and Python (GitHub:
+- **Downloads on first use** (pinned versions, checked against their checksums): FFmpeg (GitHub: this repository's
+  deps-ffmpeg release for Linux, FFmpeg-Builds as the fallback; ffmpeg.martin-riedl.de for macOS), a headless Chromium (cdn.playwright.dev), uv and Python (GitHub:
   astral-sh), a part of the video renderer (registry.npmjs.org), Python packages (PyPI) and voice models
   (huggingface.co). These servers see your IP address; the worker sends them none of your content.
 - **Azure speech, only if you set it up:** with your own Azure OpenAI endpoint and key in a project (`tts.azure`),
